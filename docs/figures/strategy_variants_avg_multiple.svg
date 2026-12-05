@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 660" width="760" height="660" font-family="Helvetica,Arial,sans-serif" font-size="12"><rect width="760" height="660" fill="#ffffff"/>
+<text x="20" y="24" font-size="15" font-weight="bold">Strategy variants: lifetime average multiple (n &#8805; 300 closed paper trades, to 28 Nov 2026)</text>
+<text x="222" y="57" text-anchor="end" fill="#333">evo_m5</text><rect x="230" y="46" width="448.3" height="14" fill="#8b949e"/><text x="684.3" y="57" fill="#333">0.954  (n=1,051)</text>
+<text x="222" y="77" text-anchor="end" fill="#333">chanA_m2</text><rect x="230" y="66" width="441.7" height="14" fill="#8b949e"/><text x="677.7" y="77" fill="#333">0.940  (n=4,456)</text>
+<text x="222" y="97" text-anchor="end" fill="#333">evo_1018_x2</text><rect x="230" y="86" width="441.4" height="14" fill="#8b949e"/><text x="677.4" y="97" fill="#333">0.939  (n=1,051)</text>
+<text x="222" y="117" text-anchor="end" fill="#333">jev_p3</text><rect x="230" y="106" width="439.7" height="14" fill="#8b949e"/><text x="675.7" y="117" fill="#333">0.935  (n=2,302)</text>
+<text x="222" y="137" text-anchor="end" fill="#333">m3_exit</text><rect x="230" y="126" width="437.1" height="14" fill="#1f6feb"/><text x="673.1" y="137" fill="#333">0.930  (n=11,052)</text>
+<text x="222" y="157" text-anchor="end" fill="#333">evo_1018_x7</text><rect x="230" y="146" width="437.0" height="14" fill="#8b949e"/><text x="673.0" y="157" fill="#333">0.930  (n=1,009)</text>
+<text x="222" y="177" text-anchor="end" fill="#333">chanA_dd</text><rect x="230" y="166" width="433.2" height="14" fill="#8b949e"/><text x="669.2" y="177" fill="#333">0.922  (n=6,722)</text>
+<text x="222" y="197" text-anchor="end" fill="#333">chanA_hold</text><rect x="230" y="186" width="432.8" height="14" fill="#8b949e"/><text x="668.8" y="197" fill="#333">0.921  (n=6,719)</text>
+<text x="222" y="217" text-anchor="end" fill="#333">chanA_both_upgrade</text><rect x="230" y="206" width="431.9" height="14" fill="#8b949e"/><text x="667.9" y="217" fill="#333">0.919  (n=4,469)</text>
+<text x="222" y="237" text-anchor="end" fill="#333">a5_dip_m3</text><rect x="230" y="226" width="428.5" height="14" fill="#8b949e"/><text x="664.5" y="237" fill="#333">0.912  (n=8,155)</text>
+<text x="222" y="257" text-anchor="end" fill="#333">a5_d60_m3</text><rect x="230" y="246" width="427.0" height="14" fill="#8b949e"/><text x="663.0" y="257" fill="#333">0.908  (n=10,177)</text>
+<text x="222" y="277" text-anchor="end" fill="#333">a5_now_m3</text><rect x="230" y="266" width="426.7" height="14" fill="#8b949e"/><text x="662.7" y="277" fill="#333">0.908  (n=586)</text>
+<text x="222" y="297" text-anchor="end" fill="#333">chanA_dd_leg</text><rect x="230" y="286" width="426.6" height="14" fill="#8b949e"/><text x="662.6" y="297" fill="#333">0.908  (n=472)</text>
+<text x="222" y="317" text-anchor="end" fill="#333">early_out</text><rect x="230" y="306" width="421.4" height="14" fill="#8b949e"/><text x="657.4" y="317" fill="#333">0.896  (n=11,049)</text>
+<text x="222" y="337" text-anchor="end" fill="#333">a5_now_st</text><rect x="230" y="326" width="421.3" height="14" fill="#8b949e"/><text x="657.3" y="337" fill="#333">0.896  (n=586)</text>
+<text x="222" y="357" text-anchor="end" fill="#333">steady</text><rect x="230" y="346" width="416.5" height="14" fill="#8b949e"/><text x="652.5" y="357" fill="#333">0.886  (n=11,040)</text>
+<text x="222" y="377" text-anchor="end" fill="#333">a5_d120_m3</text><rect x="230" y="366" width="415.0" height="14" fill="#8b949e"/><text x="651.0" y="377" fill="#333">0.883  (n=10,147)</text>
+<text x="222" y="397" text-anchor="end" fill="#333">evo_moonbag40</text><rect x="230" y="386" width="412.3" height="14" fill="#8b949e"/><text x="648.3" y="397" fill="#333">0.877  (n=4,161)</text>
+<text x="222" y="417" text-anchor="end" fill="#333">a5_dip_st</text><rect x="230" y="406" width="411.0" height="14" fill="#8b949e"/><text x="647.0" y="417" fill="#333">0.874  (n=8,150)</text>
+<text x="222" y="437" text-anchor="end" fill="#333">a5_d180_m3</text><rect x="230" y="426" width="410.0" height="14" fill="#8b949e"/><text x="646.0" y="437" fill="#333">0.872  (n=10,132)</text>
+<text x="222" y="457" text-anchor="end" fill="#333">evo_moonbag50</text><rect x="230" y="446" width="408.6" height="14" fill="#8b949e"/><text x="644.6" y="457" fill="#333">0.869  (n=4,166)</text>
+<text x="222" y="477" text-anchor="end" fill="#333">a5_d60_st</text><rect x="230" y="466" width="402.1" height="14" fill="#8b949e"/><text x="638.1" y="477" fill="#333">0.856  (n=10,169)</text>
+<text x="222" y="497" text-anchor="end" fill="#333">a5_d180_st</text><rect x="230" y="486" width="391.8" height="14" fill="#8b949e"/><text x="627.8" y="497" fill="#333">0.834  (n=10,118)</text>
+<text x="222" y="517" text-anchor="end" fill="#333">a5_d120_st</text><rect x="230" y="506" width="390.9" height="14" fill="#8b949e"/><text x="626.9" y="517" fill="#333">0.832  (n=10,137)</text>
+<text x="222" y="537" text-anchor="end" fill="#333">moonshot_trail</text><rect x="230" y="526" width="382.3" height="14" fill="#8b949e"/><text x="618.3" y="537" fill="#333">0.813  (n=11,047)</text>
+<text x="222" y="557" text-anchor="end" fill="#333">evo_moonshot_ts45_tight4</text><rect x="230" y="546" width="379.8" height="14" fill="#8b949e"/><text x="615.8" y="557" fill="#333">0.808  (n=2,403)</text>
+<text x="222" y="577" text-anchor="end" fill="#333">moonshot</text><rect x="230" y="566" width="376.5" height="14" fill="#8b949e"/><text x="612.5" y="577" fill="#333">0.801  (n=11,048)</text>
+<text x="222" y="597" text-anchor="end" fill="#333">evo_moonshot_ts45</text><rect x="230" y="586" width="373.4" height="14" fill="#8b949e"/><text x="609.4" y="597" fill="#333">0.794  (n=2,403)</text>
+<text x="222" y="617" text-anchor="end" fill="#333">a7_half2x_72h_cut3</text><rect x="230" y="606" width="342.5" height="14" fill="#8b949e"/><text x="578.5" y="617" fill="#333">0.729  (n=3,946)</text>
+<text x="222" y="637" text-anchor="end" fill="#333">a7_half2x_72h</text><rect x="230" y="626" width="261.0" height="14" fill="#8b949e"/><text x="497.0" y="637" fill="#333">0.555  (n=3,948)</text>
+<line x1="700.0" x2="700.0" y1="36" y2="650" stroke="#555" stroke-dasharray="5 4"/><text x="700.0" y="660" text-anchor="middle" fill="#555" font-size="11">1.00 break-even</text>
+</svg>

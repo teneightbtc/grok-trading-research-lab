@@ -1,0 +1,12 @@
+*.db
+*.db-*
+*.sqlite
+*.pkl
+*.env
+.env*
+node_modules/
+__pycache__/
+venv/
+.venv/
+logs/
+*.log
